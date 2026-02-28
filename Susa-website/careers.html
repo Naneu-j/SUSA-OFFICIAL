@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SUSA Hero</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="/CSS/styles.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar" id="navbar">
+  <div class="logo">
+    <img src="/Images/Logo 2.png" alt="logo">
+    Samburu University Students Association(SUSA)
+  </div>
+
+  <ul class="nav-links">
+    <li>
+        <a href="index.html">Home</a>
+    </li>
+    <li>
+        <a href="about.html">About Us</a>
+    </li>
+    <li>
+        <a href="#pages">Pages</a>
+    </li>
+    <li>
+        <a href="careers.html">Careers</a>
+    </li>
+    <li>
+        <a href="contact.html">Contact</a>
+    </li>
+  </ul>
+
+  <div class="search">
+    <input type="text" placeholder="Search">
+    <i class="fa fa-search"></i>
+  </div>
+</div>
+
+<section class="hero careers-hero">
+  <div class="hero-content show">
+    <h1>Join Our Team</h1>
+    <p>Build your leadership skills and give back to the Samburu student community.</p>
+  </div>
+</section>
+
+<section class="jobs-section">
+    <div class="container">
+        <span class="badge">OPENINGS</span>
+        <h2>Current Opportunities</h2>
+        
+        <div class="job-grid">
+            <div class="job-card">
+                <div class="job-header">
+                    <h3>Student Mentor</h3>
+                    <span class="job-type">Volunteer</span>
+                </div>
+                <p>Support first-year students in navigating university life and academic excellence.</p>
+                <button class="btn-small">Apply Now</button>
+            </div>
+
+            <div class="job-card">
+                <div class="job-header">
+                    <h3>Campus Ambassador</h3>
+                    <span class="job-type">Part-time</span>
+                </div>
+                <p>Represent SUSA on your campus and coordinate local student meetups.</p>
+                <button class="btn-small">Apply Now</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="application-section">
+    <div class="container">
+        <span class="badge">CAREERS</span>
+        <h2>How to Apply</h2>
+
+        <p>
+            To apply for any of the positions, please send your resume and a brief cover letter to 
+            <a href="mailto:careers@susa.org">careers@susa.org</a>.
+        </p>
+
+        <p class="sub-heading">In your cover letter, please include:</p>
+
+        <ul>
+            <li>Your motivation for joining SUSA</li>
+            <li>Relevant experience or skills</li>
+            <li>How you plan to contribute to the SUSA community</li>
+        </ul>
+
+        <p class="closing">
+            We look forward to hearing from passionate students eager to make a difference!
+        </p>
+    </div>
+</section>
+
+<footer id="footer">
+  <div class="footer-top">
+
+    <!-- Center Branding -->
+    <div class="footer-brand">
+      <h2>SUSA</h2>
+      <p>Inspire . Aspire . Empower.</p>
+    </div>
+
+    <!-- Links Section -->
+    <div class="footer-links">
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Events</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Scholarships</a></li>
+          <li><a href="#">Support</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Stay Connected -->
+    <div class="footer-connect">
+      <h3>Stay Connected</h3>
+      <p>Follow us for the latest updates.</p>
+    </div>
+
+  </div>
+
+  <!-- Bottom Copyright -->
+  <div class="footer-bottom">
+    <p>© 2026 SUSA. All rights reserved.</p>
+  </div>
+</footer>
+<script>/* Navbar Scroll Effect *//* Navbar Scroll Effect */
+const navbar = document.getElementById("navbar");
+
+window.addEventListener("scroll",()=>{
+  if(window.scrollY > window.innerHeight - 100){
+    navbar.classList.add("scrolled");
+  }else{
+    navbar.classList.remove("scrolled");
+  }
+});</script>
+<script src="/Js/about.js"></script>
+</body>
+</html>
